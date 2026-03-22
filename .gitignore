@@ -1,3 +1,3 @@
 # Workspace-level gitignore
-# Ignore Codex environment file containing local environment metadata
-/.codex/environments/environment.toml
+# Ignore Codex environment folder containing local environment metadata
+/.codex/
